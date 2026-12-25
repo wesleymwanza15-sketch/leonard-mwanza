@@ -81,7 +81,7 @@
 
     /* Hero */
     .hero {
-      padding: 4.5rem 0 3.5rem;
+      padding: 5.5rem 0 3.5rem;
       display: grid;
       grid-template-columns: 1.2fr 0.8fr;
       gap: 3rem;
@@ -324,6 +324,17 @@
       border-top: 1px solid var(--border);
     }
 
+    .footer-credit a {
+      color: var(--accent);
+      font-weight: 600;
+      transition: opacity 0.2s ease;
+    }
+
+    .footer-credit a:hover {
+      opacity: 0.8;
+      text-decoration: underline;
+    }
+
     /* Scroll Reveal Animation */
     .reveal {
       opacity: 0;
@@ -360,6 +371,13 @@
       .nav-links {
         gap: 1rem;
         font-size: 0.85rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .footer-credit {
+        display: block;
+        margin-top: 0.35rem;
       }
     }
   </style>
@@ -532,6 +550,9 @@
   <footer>
     <div class="container">
       &copy; <span id="year"></span> Leonard M. Mwanza. All rights reserved.
+      <span class="footer-credit">
+        | Designed by <a href="https://wesleymwanza15-sketch.github.io/" target="_blank" rel="noopener">phoenix_view_bwm media</a>
+      </span>
     </div>
   </footer>
 
